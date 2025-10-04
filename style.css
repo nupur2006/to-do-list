@@ -1,0 +1,93 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+
+.app{
+    width:100%;
+    color: rgba(72, 18, 45, 0.867);
+    font-weight: 200;
+    font-size: x-large;
+    background-color: rgb(235, 215, 197);
+    text-align: center;
+    border-radius: 10px;
+    padding: 40px 30px 70px;
+    margin: 100px auto 20px;
+    max-width: 520px;
+}
+.app img{
+    width:60px;
+    padding :10px 0px 0px;
+    margin-left:20px;
+}
+.box{
+    width:100%;
+    background:linear-gradient(120deg, rgb(69, 2, 55),rgb(11, 78, 145) );
+    min-height:100vh ;
+    padding:10px;
+}
+.form{
+    border:0px;
+    align-items: center;
+    border-radius: 20px;
+    margin-bottom: 0px;
+    padding: 20px 20px 40px;
+}
+input{
+    padding:5px;
+    color:rgb(0, 0, 0);
+    font-style:bold;
+    font-weight: 20;
+    border-radius: 20px;
+}
+button{
+    background-color: yellow;
+    border-radius: 20px;
+    padding: 5px 5px 5px;
+    font-style: bold;
+    width:15%;
+}
+button:hover{
+    background-color: rgb(72, 234, 72);
+}
+ul li{
+   padding: 12px 8px 12px 50px;
+   align-content:last baseline ;
+   display: flex;
+   color: rgb(223, 45, 45);
+}
+ul li::before{
+    border-color: black;
+    content:'';
+    height: 29px;
+    width: 29px;
+    border-radius: 50%;
+    background-image:url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8uSiOWvA0x-CIRPf0jOIQjA2Y0wAX-W2rsQ&s);
+    background-size: cover;
+    background-position: center;
+    top: 24px;
+    left:8px;
+}
+ul li.checked{
+    color: rgb(9, 16, 151);
+    text-decoration: line-through;
+}
+ul li.checked::before{
+    background-image: url(https://static.thenounproject.com/png/2349309-200.png);
+}
+cross{
+    border-radius: 50%;
+    border-color: black;
+    margin-left: 400px;
+    padding: 5px 5px 5px;
+    cursor: pointer;
+    position: absolute;
+}
+cross:hover{
+    background-color: rgb(178, 174, 174);
+}
+
+
+
